@@ -1,0 +1,12 @@
+# Install torch and torchvision for your CUDA version first (https://pytorch.org/get-started/locally/).
+# Versions tested with this release are given in comments (see README, Numerical reproducibility).
+torch>=2.1            # 2.11.0+cu128
+torchvision>=0.16     # 0.26.0
+numpy>=1.24           # 2.4.6
+scipy>=1.10           # 1.16.3
+opencv-python>=4.8    # 5.1.0.95
+scikit-image>=0.21    # 0.26.0
+pillow>=10.0          # 11.3.0
+lpips>=0.1.4          # 0.1.4
+rapidocr-onnxruntime>=1.3   # 1.4.4, character legibility study only
+onnxruntime>=1.16     # 1.32.0
