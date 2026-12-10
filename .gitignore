@@ -1,0 +1,12 @@
+data/
+runs/
+results/
+weights/
+*.pt
+*.pth
+*.npy
+*.npz
+__pycache__/
+*.pyc
+.vscode/
+.idea/
