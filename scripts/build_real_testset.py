@@ -1,4 +1,4 @@
-"""Curate Set R: 48 genuinely deteriorated 256 x 256 crops from the six held-out test volumes, with masks
+"""Curate Set R: 48 genuinely deteriorated 256 x 256 crops from the held-out test volumes, with masks
 segmented by the rules below:
 - worm (12 crops): genuine insect wormholes & tunnels with sharp paper-edge rims
 - crack (12 crops): genuine wood-grain block splits severing continuous frame rails / long carved contours

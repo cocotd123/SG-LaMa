@@ -3,7 +3,7 @@
 Expected layout: <scan_dir>/<volume folder containing '第<N>卷'>/*.jpg
 
 Sampling: 110 random pages per volume (Python `random`, seed 2026), grayscale, 1/4 scale (794 x 1122).
-Split by volume: test 3, 12, 19, 26, 33, 40; validation 15, 37; training = the other 30 volumes.
+Split by volume: test 3, 12, 19, 26, 33, 40; validation 15, 37; training = all other volumes.
 Also writes 1/2-scale (1588 x 2244) copies of the first 40 sorted pages of each test volume (Set C).
 
 Outputs in <data_dir>: train.npy, val.npy, test.npy, meta.json, test_hr.npy, test_hr.json
